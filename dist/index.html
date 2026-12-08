@@ -9,9 +9,9 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" href="assets/favicon.svg" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="cosmos-v7.css?v=apple-16">
+  <link rel="stylesheet" href="cosmos-v7.css?v=apple-17">
   <script defer src="navigation.js?v=apple-4"></script>
-  <script defer src="apple-motion.js?v=apple-14"></script>
+  <script defer src="apple-motion.js?v=apple-17"></script>
   <script defer src="savings-calculator.js?v=apple-4"></script>
 </head>
 <body class="cosmos-v7">
@@ -116,12 +116,11 @@
       </div>
     </section>
 
-    <!-- ==================== CHAPTER 3: PURE WHITE — 16 EXAMPLES IN APPLE BENTO + INTERACTIVE SHEETS ==================== -->
+    <!-- ==================== CHAPTER 3: PURE WHITE — 16 EXAMPLES ==================== -->
     <section class="section section--white examples" id="oferta" aria-labelledby="przyklady" tabindex="-1">
       <div class="container">
         <header class="section-header section-header--examples reveal">
           <h2 id="przyklady" tabindex="-1">Co możemy <em class="ai-spectrum">wdrożyć</em> w Twojej firmie?</h2>
-          <p class="section-sub">Kliknij dowolny przykład, aby otworzyć podgląd działania AI na rzeczywistym procesie.</p>
         </header>
 
         <!-- Sticky Apple Segmented Quick-Jump Pill Bar (stays visible through all 4 offer areas) -->
@@ -140,7 +139,6 @@
             <div class="chapter-hero-copy">
               <h3 id="praca-biura-title">Praca biura</h3>
               <p>Dokumenty, firmowa baza wiedzy, raporty tygodniowe i plan wdrożenia nowego pracownika — uporządkowane bez ręcznego przepisywania.</p>
-              <button type="button" class="apple-link apple-link--light" data-open-demo="praca-biurowa">Zobacz działanie na przykładzie <span class="chevron" aria-hidden="true">›</span></button>
             </div>
             <div class="chapter-hero-media">
               <img src="assets/ai-praca-biurowa-sloneczne-biuro.webp" width="896" height="672" alt="Praca biura wspomagana przez AI" loading="lazy" decoding="async">
@@ -148,45 +146,21 @@
           </div>
 
           <ul class="bento-grid bento-grid--2" role="list">
-            <li class="bento-card reveal" data-open-demo="praca-biurowa">
-              <div class="bento-card-body">
-                <h4>Praca biurowa</h4>
-                <p>AI odczytuje z maili i PDF‑ów kwoty, terminy i numery dokumentów. Uzupełnia tabelę, a brakujące dane oznacza do sprawdzenia.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="praca-biurowa" aria-label="Zobacz przykład działania: Praca biurowa">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Praca biurowa</h4>
+              <p>AI odczytuje z maili i PDF‑ów kwoty, terminy i numery dokumentów. Uzupełnia tabelę, a brakujące dane oznacza do sprawdzenia.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="baza-wiedzy">
-              <div class="bento-card-body">
-                <h4>Firmowa baza wiedzy</h4>
-                <p>Pracownik pyta o warunki dostawy albo parametry produktu. AI wyszukuje odpowiedź w firmowych dokumentach i podaje link do źródła.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="baza-wiedzy" aria-label="Zobacz przykład działania: Firmowa baza wiedzy">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Firmowa baza wiedzy</h4>
+              <p>Pracownik pyta o warunki dostawy albo parametry produktu. AI wyszukuje odpowiedź w firmowych dokumentach i podaje link do źródła.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="raport-tygodniowy">
-              <div class="bento-card-body">
-                <h4>Raport tygodniowy</h4>
-                <p>System zbiera wyniki z CRM i arkuszy. AI wskazuje zmiany względem poprzedniego tygodnia i podaje liczby, na których opiera podsumowanie.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="raport-tygodniowy" aria-label="Zobacz przykład działania: Raport tygodniowy">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Raport tygodniowy</h4>
+              <p>System zbiera wyniki z CRM i arkuszy. AI wskazuje zmiany względem poprzedniego tygodnia i podaje liczby, na których opiera podsumowanie.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="wdrozenie-pracownika">
-              <div class="bento-card-body">
-                <h4>Wdrożenie pracownika</h4>
-                <p>Z firmowych procedur AI przygotowuje plan pierwszego tygodnia dla nowego pracownika, z zadaniami i linkami do instrukcji.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="wdrozenie-pracownika" aria-label="Zobacz przykład działania: Wdrożenie pracownika">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Wdrożenie pracownika</h4>
+              <p>Z firmowych procedur AI przygotowuje plan pierwszego tygodnia dla nowego pracownika, z zadaniami i linkami do instrukcji.</p>
             </li>
           </ul>
         </section>
@@ -197,7 +171,6 @@
             <div class="chapter-hero-copy">
               <h3 id="sprzedaz-title">Sprzedaż</h3>
               <p>Szybsze ofertowanie z cennika, wyłapywanie szans rynkowych, porządek w CRM i gotowe checklisty przetargowe.</p>
-              <button type="button" class="apple-link apple-link--light" data-open-demo="ofertowanie">Zobacz działanie na przykładzie <span class="chevron" aria-hidden="true">›</span></button>
             </div>
             <div class="chapter-hero-media">
               <img src="assets/ai-ofertowanie-sloneczne-biuro.webp" width="896" height="672" alt="Sprzedaż i ofertowanie z AI" loading="lazy" decoding="async">
@@ -205,65 +178,29 @@
           </div>
 
           <ul class="bento-grid bento-grid--3" role="list">
-            <li class="bento-card reveal" data-open-demo="ofertowanie">
-              <div class="bento-card-body">
-                <h4>Ofertowanie</h4>
-                <p>AI łączy wymagania klienta z firmowym cennikiem. Handlowiec dostaje szkic oferty i listę pytań, które warto dodatkowo zadać.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="ofertowanie" aria-label="Zobacz przykład działania: Ofertowanie">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Ofertowanie</h4>
+              <p>AI łączy wymagania klienta z firmowym cennikiem. Handlowiec dostaje szkic oferty i listę pytań, które warto dodatkowo zadać.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="szanse-sprzedazowe">
-              <div class="bento-card-body">
-                <h4>Szanse sprzedażowe</h4>
-                <p>AI wyszukuje w uzgodnionych źródłach np. firmy otwierające nowe placówki. Dostajesz listę z powodami dopasowania i linkami do źródeł.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="szanse-sprzedazowe" aria-label="Zobacz przykład działania: Szanse sprzedażowe">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Szanse sprzedażowe</h4>
+              <p>AI wyszukuje w uzgodnionych źródłach np. firmy otwierające nowe placówki. Dostajesz listę z powodami dopasowania i linkami do źródeł.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="zapytania-crm">
-              <div class="bento-card-body">
-                <h4>Nowe zapytania w CRM</h4>
-                <p>AI odczytuje z maila lub formularza nazwę firmy, zakres i termin. Tworzy zgłoszenie w CRM i kieruje je do właściwego pracownika według ustalonych reguł.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="zapytania-crm" aria-label="Zobacz przykład działania: Nowe zapytania w CRM">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Nowe zapytania w CRM</h4>
+              <p>AI odczytuje z maila lub formularza nazwę firmy, zakres i termin. Tworzy zgłoszenie w CRM i kieruje je do właściwego pracownika według ustalonych reguł.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="po-spotkaniu">
-              <div class="bento-card-body">
-                <h4>Po spotkaniu z klientem</h4>
-                <p>Z transkrypcji AI przygotowuje podsumowanie ustaleń, szkic maila i zadania z terminami. Pracownik zatwierdza je przed wysyłką lub zapisem w CRM.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="po-spotkaniu" aria-label="Zobacz przykład działania: Po spotkaniu z klientem">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Po spotkaniu z klientem</h4>
+              <p>Z transkrypcji AI przygotowuje podsumowanie ustaleń, szkic maila i zadania z terminami. Pracownik zatwierdza je przed wysyłką lub zapisem w CRM.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="przetargi">
-              <div class="bento-card-body">
-                <h4>Przetargi</h4>
-                <p>AI wyciąga z dokumentacji terminy, wymagane załączniki i kryteria. Zespół dostaje checklistę oraz linki do odpowiednich fragmentów.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="przetargi" aria-label="Zobacz przykład działania: Przetargi">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Przetargi</h4>
+              <p>AI wyciąga z dokumentacji terminy, wymagane załączniki i kryteria. Zespół dostaje checklistę oraz linki do odpowiednich fragmentów.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="utkniete-szanse">
-              <div class="bento-card-body">
-                <h4>Szanse, które utknęły w CRM</h4>
-                <p>System wyszukuje otwarte szanse bez ustalonego następnego kroku. AI podsumowuje ostatni kontakt i przygotowuje szkic wiadomości.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="utkniete-szanse" aria-label="Zobacz przykład działania: Szanse, które utknęły w CRM">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Szanse, które utknęły w CRM</h4>
+              <p>System wyszukuje otwarte szanse bez ustalonego następnego kroku. AI podsumowuje ostatni kontakt i przygotowuje szkic wiadomości.</p>
             </li>
           </ul>
         </section>
@@ -274,7 +211,6 @@
             <div class="chapter-hero-copy">
               <h3 id="marketing-title">Marketing</h3>
               <p>Pierwsze wersje treści zgodne z głosem marki, edytowalne szkice prezentacji i rzetelna analiza opinii klientów.</p>
-              <button type="button" class="apple-link apple-link--light" data-open-demo="marketing-tresci">Zobacz działanie na przykładzie <span class="chevron" aria-hidden="true">›</span></button>
             </div>
             <div class="chapter-hero-media">
               <img src="assets/ai-marketing-tresci-sloneczne-biuro.webp" width="896" height="672" alt="Marketing i tworzenie treści z AI" loading="lazy" decoding="async">
@@ -282,35 +218,17 @@
           </div>
 
           <ul class="bento-grid bento-grid--3" role="list">
-            <li class="bento-card reveal" id="marketing-i-tresci" data-open-demo="marketing-tresci" tabindex="-1">
-              <div class="bento-card-body">
-                <h4>Marketing i treści</h4>
-                <p>Na podstawie wytycznych marki, AI proponuje tematy i przygotowuje pierwsze wersje postów do social mediów, newsletterów i artykułów na blog. Zespół sprawdza i dopracowuje treści przed publikacją.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="marketing-tresci" aria-label="Zobacz przykład działania: Marketing i treści">+</button>
-              </div>
+            <li class="bento-card reveal" id="marketing-i-tresci" tabindex="-1">
+              <h4>Marketing i treści</h4>
+              <p>Na podstawie wytycznych marki, AI proponuje tematy i przygotowuje pierwsze wersje postów do social mediów, newsletterów i artykułów na blog. Zespół sprawdza i dopracowuje treści przed publikacją.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="prezentacje">
-              <div class="bento-card-body">
-                <h4>Przygotowywanie prezentacji</h4>
-                <p>Z notatek i danych AI układa kolejność slajdów, proponuje nagłówki i przygotowuje notatki dla prezentera. Zespół dostaje edytowalny szkic w firmowym szablonie, sprawdza dane i dopracowuje przekaz.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="prezentacje" aria-label="Zobacz przykład działania: Przygotowywanie prezentacji">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Przygotowywanie prezentacji</h4>
+              <p>Z notatek i danych AI układa kolejność slajdów, proponuje nagłówki i przygotowuje notatki dla prezentera. Zespół dostaje edytowalny szkic w firmowym szablonie, sprawdza dane i dopracowuje przekaz.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="analiza-opinii">
-              <div class="bento-card-body">
-                <h4>Analiza opinii klientów</h4>
-                <p>AI grupuje powtarzające się uwagi z ankiet, rozmów i zgłoszeń. Zespół dostaje listę problemów z przykładami wypowiedzi klientów.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="analiza-opinii" aria-label="Zobacz przykład działania: Analiza opinii klientów">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Analiza opinii klientów</h4>
+              <p>AI grupuje powtarzające się uwagi z ankiet, rozmów i zgłoszeń. Zespół dostaje listę problemów z przykładami wypowiedzi klientów.</p>
             </li>
           </ul>
         </section>
@@ -321,7 +239,6 @@
             <div class="chapter-hero-copy">
               <h3 id="obsluga-i-operacje-title">Obsługa klienta i operacje</h3>
               <p>Błyskawiczne szkice odpowiedzi o statusie dostaw, uporządkowane reklamacje i natychmiastowe porównania ofert dostawców.</p>
-              <button type="button" class="apple-link apple-link--light" data-open-demo="oferty-dostawcow">Zobacz działanie na przykładzie <span class="chevron" aria-hidden="true">›</span></button>
             </div>
             <div class="chapter-hero-media">
               <img src="assets/ai-zamowienia-dostawy-sloneczne-biuro.webp" width="896" height="672" alt="Obsługa klienta i operacje z AI" loading="lazy" decoding="async">
@@ -329,35 +246,17 @@
           </div>
 
           <ul class="bento-grid bento-grid--3" role="list">
-            <li class="bento-card reveal" data-open-demo="zamowienia-dostawy">
-              <div class="bento-card-body">
-                <h4>Zamówienia i dostawy</h4>
-                <p>System pobiera status zamówienia i termin dostawy. AI przygotowuje szkic odpowiedzi dla klienta i wskazuje dane, które warto potwierdzić.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="zamowienia-dostawy" aria-label="Zobacz przykład działania: Zamówienia i dostawy">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Zamówienia i dostawy</h4>
+              <p>System pobiera status zamówienia i termin dostawy. AI przygotowuje szkic odpowiedzi dla klienta i wskazuje dane, które warto potwierdzić.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="reklamacje-serwis">
-              <div class="bento-card-body">
-                <h4>Reklamacje i serwis</h4>
-                <p>AI porządkuje zgłoszenia i wyszukuje podobne przypadki. Zespół otrzymuje listę informacji, o które trzeba dopytać klienta.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="reklamacje-serwis" aria-label="Zobacz przykład działania: Reklamacje i serwis">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Reklamacje i serwis</h4>
+              <p>AI porządkuje zgłoszenia i wyszukuje podobne przypadki. Zespół otrzymuje listę informacji, o które trzeba dopytać klienta.</p>
             </li>
-            <li class="bento-card reveal" data-open-demo="oferty-dostawcow">
-              <div class="bento-card-body">
-                <h4>Porównywanie ofert dostawców</h4>
-                <p>AI zestawia ceny, terminy i warunki dostawy z kilku ofert w jednej tabeli. Zespół zakupów widzi rozbieżności i ceny od różnych dostawców.</p>
-              </div>
-              <div class="bento-card-foot">
-                <span class="bento-hint">Zobacz przykład AI</span>
-                <button type="button" class="plus-btn" data-open-demo="oferty-dostawcow" aria-label="Zobacz przykład działania: Porównywanie ofert dostawców">+</button>
-              </div>
+            <li class="bento-card reveal">
+              <h4>Porównywanie ofert dostawców</h4>
+              <p>AI zestawia ceny, terminy i warunki dostawy z kilku ofert w jednej tabeli. Zespół zakupów widzi rozbieżności i ceny od różnych dostawców.</p>
             </li>
           </ul>
         </section>
@@ -531,46 +430,5 @@
       </div>
     </div>
   </footer>
-
-  <!-- ==================== APPLE INTELLIGENCE INTERACTIVE FEATURE SHEET MODAL ==================== -->
-  <div class="sheet-backdrop" id="demo-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
-    <div class="sheet-panel">
-      <button type="button" class="sheet-close" id="sheet-close" aria-label="Zamknij podgląd">×</button>
-
-      <div class="sheet-header">
-        <p class="sheet-eyebrow" id="sheet-area">Praca biura</p>
-        <h3 id="sheet-title">Praca biurowa</h3>
-        <p class="sheet-desc" id="sheet-desc"></p>
-      </div>
-
-      <!-- Apple Segmented Before / After AI Toggle -->
-      <div class="sheet-controls">
-        <div class="sheet-segment" role="group" aria-label="Porównanie przed i z AI">
-          <button type="button" class="sheet-seg-btn" data-sheet-mode="before" aria-pressed="false">Przed AI</button>
-          <button type="button" class="sheet-seg-btn" data-sheet-mode="ai" aria-pressed="true">Z AI Creanso</button>
-        </div>
-        <span class="sheet-time" id="sheet-time">24 min → 38 sek.</span>
-      </div>
-
-      <!-- Luminous Apple Intelligence Frosted Glass Canvas -->
-      <div class="ai-glow-frame" id="sheet-glow-frame" data-mode="ai">
-        <div class="ai-glow-inner">
-          <div class="sheet-before-pane" id="sheet-before-pane" hidden>
-            <p class="pane-kicker" id="sheet-input-label">Wejście przed wdrożeniem</p>
-            <p class="sheet-raw-text" id="sheet-raw-text"></p>
-          </div>
-          <div class="sheet-after-pane" id="sheet-after-pane">
-            <p class="pane-kicker">Uporządkowany wynik AI · pod kontrolą zespołu</p>
-            <div class="sheet-cards" id="sheet-cards"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="sheet-footer">
-        <p class="sheet-human" id="sheet-human"></p>
-        <a class="button button-primary button-sm" href="#kontakt" id="sheet-cta">Porozmawiajmy o tym procesie</a>
-      </div>
-    </div>
-  </div>
 </body>
 </html>
