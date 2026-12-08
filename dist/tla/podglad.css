@@ -1,0 +1,12 @@
+.preview-tools { position:sticky; top:0; z-index:12; display:flex; justify-content:center; align-items:center; gap:12px; height:48px; background:#0b1120; color:white; border-bottom:1px solid #ffffff3a; font:500 14px Hanken,Arial,sans-serif; }
+.preview-tools label { display:flex; align-items:center; gap:10px; }
+.preview-tools select,.preview-tools button { font:inherit; border:1px solid #8a94a9; border-radius:6px; background:#192033; color:white; padding:5px 10px; min-height:32px; cursor:pointer; }
+.preview-tools button[aria-pressed=true] { border-color:#ff5101; background:#542910; }
+.preview-tools ~ .site-header { top:48px; }
+.dna-scene[data-variant=fala] { background:radial-gradient(ellipse at 30% 55%,#20214a,#0c1026 52%,#060b18); }
+.background-only > :is(header,main,footer,.skip-link) { display:none; }
+.background-only { min-height:100svh; }
+@media (prefers-reduced-motion:no-preference) {
+  .dna-scene[data-variant=wstegi] img { animation:tkanina 18s ease-in-out infinite alternate; }
+  @keyframes tkanina { to { scale:1.04; } }
+}
