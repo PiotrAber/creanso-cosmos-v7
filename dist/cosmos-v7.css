@@ -150,9 +150,10 @@ h2 {
   padding: 0;
   background: none;
   font-family: var(--font-text);
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 400;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.022em;
+  line-height: 1.17648;
   cursor: pointer;
 }
 .apple-link--dark { color: #ff5100; }
