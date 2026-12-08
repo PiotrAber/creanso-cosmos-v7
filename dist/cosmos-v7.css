@@ -1125,6 +1125,7 @@ a:hover .chevron { transform: translateX(3px); }
 
 @media (max-width: 860px) {
   .site-header { top: 10px; }
+  .hero { padding-top: clamp(108px, 16vw, 124px); }
   .header-inner {
     position: relative;
     width: calc(100% - var(--gutter) * 2);
