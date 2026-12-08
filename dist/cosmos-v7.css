@@ -1162,6 +1162,7 @@ a:hover .chevron { transform: translateX(3px); }
   }
   .site-nav .nav-contact { margin-top: 14px; min-height: 44px; font-size: 16px; }
   .category-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .savings-contact { align-self: center; }
 }
 
 @media (max-width: 640px) {
