@@ -541,6 +541,7 @@ a:hover .chevron { transform: translateX(3px); }
   max-width: 40ch;
 }
 .chapter-hero-copy .apple-link { font-size: 16px; margin-top: 4px; }
+.chapter-hero-cta { margin-top: 8px; }
 .chapter-hero-media {
   position: relative;
   min-height: 280px;
