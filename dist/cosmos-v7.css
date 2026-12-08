@@ -1141,17 +1141,14 @@ a:hover .chevron { transform: translateX(3px); }
     gap: 0;
     padding: 10px 20px 18px;
     border-radius: 24px;
-    background: rgba(0, 0, 0, 0.84);
-    backdrop-filter: saturate(180%) blur(24px);
-    -webkit-backdrop-filter: saturate(180%) blur(24px);
-    border: 1px solid rgba(255, 255, 255, 0.13);
-    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.42);
-  }
-  .site-header.is-on-light .menu-toggle:not([hidden]) + .site-nav,
-  .portfolio-page .site-header .menu-toggle:not([hidden]) + .site-nav {
     background: #000000;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.52);
+  }
+  .site-header.is-on-light .menu-toggle:not([hidden]) + .site-nav,
+  .portfolio-page .site-header .menu-toggle:not([hidden]) + .site-nav {
     border-color: #000000;
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
   }
