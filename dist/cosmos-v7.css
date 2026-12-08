@@ -251,8 +251,8 @@ a:hover .chevron { transform: translateX(3px); }
 .hero {
   background: var(--black);
   color: var(--light-ink);
-  padding-top: calc(78px + clamp(32px, 4.2vw, 56px));
-  padding-bottom: clamp(56px, 7vw, 96px);
+  padding-top: calc(88px + clamp(44px, 6.5vw, 88px));
+  padding-bottom: clamp(56px, 6.5vw, 88px);
   text-align: center;
   overflow: hidden;
 }
@@ -282,38 +282,7 @@ a:hover .chevron { transform: translateX(3px); }
   align-items: center;
   justify-content: center;
   gap: 14px 28px;
-  margin-top: 30px;
-}
-
-.hero-media {
-  position: relative;
-  z-index: 1;
-  width: clamp(220px, 27vw, 336px);
-  margin: clamp(32px, 4.4vw, 54px) auto clamp(8px, 1.5vw, 18px);
-  perspective: 1100px;
-  pointer-events: none;
-}
-.hero-media::before {
-  content: "";
-  position: absolute;
-  inset: -14%;
-  border-radius: 999px;
-  background: radial-gradient(circle at var(--glow-x, 38%) var(--glow-y, 44%), rgba(255, 81, 0, 0.24), rgba(255, 138, 61, 0.12) 44%, transparent 70%);
-  filter: blur(28px);
-  opacity: 0.85;
-  pointer-events: none;
-  transition: opacity 0.4s var(--ease-apple);
-}
-.hero-media img {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  height: auto;
-  display: block;
-  margin-inline: auto;
-  transform-style: preserve-3d;
-  will-change: transform;
-  filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.72));
+  margin-top: 34px;
 }
 
 /* Keynote 4-column AI Support Pillars */
@@ -323,8 +292,8 @@ a:hover .chevron { transform: translateX(3px); }
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-top: clamp(32px, 5vw, 60px);
-  padding-top: clamp(30px, 4vw, 48px);
+  margin-top: clamp(52px, 6.5vw, 84px);
+  padding-top: clamp(32px, 4vw, 48px);
   border-top: 1px solid var(--border-dark);
   text-align: center;
 }
