@@ -370,10 +370,10 @@ a:hover .chevron { transform: translateX(3px); }
   font-size: clamp(17px, 1.5vw, 21px);
   font-weight: 600;
   letter-spacing: -0.015em;
-  color: var(--ink-secondary);
+  color: #000000;
   margin-bottom: 12px;
 }
-.eyebrow--dark { color: var(--light-secondary); }
+.eyebrow--dark { color: #ffffff; }
 
 .section-header {
   text-align: center;
@@ -387,7 +387,7 @@ a:hover .chevron { transform: translateX(3px); }
   font-weight: 400;
   line-height: 1.4;
   letter-spacing: -0.012em;
-  color: var(--ink-secondary);
+  color: #000000;
 }
 
 /* ==================== CHAPTER 2: RAPORT AI (MANIFESTO) ==================== */
@@ -535,7 +535,7 @@ a:hover .chevron { transform: translateX(3px); }
   letter-spacing: -0.03em;
 }
 .chapter-hero p {
-  color: var(--ink-secondary);
+  color: #000000;
   font-size: 17px;
   line-height: 1.48;
   max-width: 40ch;
@@ -577,12 +577,12 @@ a:hover .chevron { transform: translateX(3px); }
 .bento-card h4 {
   font-size: clamp(1.25rem, 1.8vw, 1.5rem);
   letter-spacing: -0.025em;
-  color: var(--ink);
+  color: #000000;
 }
 .bento-card p {
   font-size: 15.5px;
   line-height: 1.5;
-  color: var(--ink-secondary);
+  color: #000000;
 }
 
 .examples-cta-wrap {
@@ -700,7 +700,7 @@ a:hover .chevron { transform: translateX(3px); }
   line-height: 1.5;
   color: var(--ink-secondary);
 }
-.section--black .section-sub { color: var(--light-secondary); }
+.section--black .section-sub { color: #ffffff; }
 .section--black .process-card {
   background: transparent;
   border-top-color: rgba(255, 255, 255, 0.14);
@@ -711,8 +711,8 @@ a:hover .chevron { transform: translateX(3px); }
   background-clip: text;
   color: transparent;
 }
-.section--black .process-card h3 { color: var(--light-ink); }
-.section--black .process-card p { color: var(--light-secondary); }
+.section--black .process-card h3 { color: #ffffff; }
+.section--black .process-card p { color: #ffffff; }
 
 /* ==================== CHAPTER 6: KALKULATOR OSZCZĘDNOŚCI ==================== */
 .noscript-note { text-align: center; color: var(--ink-secondary); }
@@ -909,7 +909,7 @@ a:hover .chevron { transform: translateX(3px); }
   font-family: var(--font-display);
   font-size: clamp(19px, 1.9vw, 24px);
   line-height: 1.38;
-  color: var(--ink-secondary);
+  color: #000000;
 }
 .contact-links {
   display: flex;
