@@ -1,0 +1,249 @@
+/* ==========================================================================
+   Creanso Cosmos v.7.1 — Cinematic Live Photos (Apple Editorial Motion)
+   Scroll-linked parallax + choreographed Ken Burns drift + window sunlight
+   sweep + subtle desktop camera pan. GPU-composited, zero distortion.
+   ========================================================================== */
+
+.chapter-hero-media.live-photo {
+  position: relative;
+  min-height: clamp(300px, 31vw, 400px);
+  overflow: hidden;
+  isolation: isolate;
+  background: #e9e8e4;
+}
+
+/* Override static v.7 hover zoom so it never fights layered animations */
+.chapter-hero:hover .chapter-hero-media.live-photo img {
+  transform: none;
+}
+
+/* Overscanned camera stage: scroll parallax + dolly zoom + pointer depth pan */
+.live-photo-stage {
+  position: absolute;
+  inset: -12%;
+  width: 124%;
+  height: 124%;
+  will-change: transform, filter, opacity;
+  transform: translate3d(0, 0, 0) scale(1.06);
+  filter: blur(4px) brightness(0.97);
+  opacity: 0.88;
+  transition:
+    filter 1.05s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.live-photo.is-revealed .live-photo-stage {
+  filter: blur(0px) brightness(1);
+  opacity: 1;
+}
+
+.live-photo-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--focal-pos, 50% 30%);
+  transform-origin: var(--focal-origin, 50% 32%);
+  will-change: transform;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+/* Per-scene camera choreography & real sunlit window alignment */
+.live-photo[data-live-photo="biuro"] {
+  --focal-pos: 50% 26%;
+  --focal-origin: 48% 30%;
+  --sun-angle: 126deg;
+  --shine-x: 22%;
+  --shine-y: 22%;
+}
+.live-photo[data-live-photo="biuro"] .live-photo-stage img {
+  animation: live-kb-biuro 11.5s ease-in-out infinite alternate;
+}
+
+.live-photo[data-live-photo="sprzedaz"] {
+  --focal-pos: 46% 24%;
+  --focal-origin: 44% 28%;
+  --sun-angle: 134deg;
+  --shine-x: 24%;
+  --shine-y: 20%;
+}
+.live-photo[data-live-photo="sprzedaz"] .live-photo-stage img {
+  animation: live-kb-sprzedaz 12.5s ease-in-out infinite alternate;
+}
+
+.live-photo[data-live-photo="marketing"] {
+  --focal-pos: 50% 30%;
+  --focal-origin: 50% 34%;
+  --sun-angle: 116deg;
+  --shine-x: 20%;
+  --shine-y: 26%;
+}
+.live-photo[data-live-photo="marketing"] .live-photo-stage img {
+  animation: live-kb-marketing 13.5s ease-in-out infinite alternate;
+}
+
+.live-photo[data-live-photo="operacje"] {
+  --focal-pos: 48% 26%;
+  --focal-origin: 48% 28%;
+  --sun-angle: 122deg;
+  --shine-x: 22%;
+  --shine-y: 20%;
+}
+.live-photo[data-live-photo="operacje"] .live-photo-stage img {
+  animation: live-kb-operacje 12s ease-in-out infinite alternate;
+}
+
+/* Pause continuous keyframe motion whenever off-screen */
+.live-photo.is-paused .live-photo-stage img,
+.live-photo.is-paused .live-sun-rays,
+.live-photo.is-paused .live-sun-wash {
+  animation-play-state: paused;
+}
+
+/* Choreographed Ken Burns keyframes — living cinema camera glide */
+@keyframes live-kb-biuro {
+  0% {
+    transform: translate3d(-2.4%, 1.1%, 0) scale(1.0) rotate(-0.55deg);
+  }
+  50% {
+    transform: translate3d(0.6%, -0.4%, 0) scale(1.055) rotate(0.15deg);
+  }
+  100% {
+    transform: translate3d(2.6%, -1.2%, 0) scale(1.105) rotate(0.6deg);
+  }
+}
+
+@keyframes live-kb-sprzedaz {
+  0% {
+    transform: translate3d(2.5%, -1.1%, 0) scale(1.10) rotate(0.55deg);
+  }
+  50% {
+    transform: translate3d(-0.4%, 0.3%, 0) scale(1.05) rotate(-0.12deg);
+  }
+  100% {
+    transform: translate3d(-2.5%, 1.2%, 0) scale(1.0) rotate(-0.55deg);
+  }
+}
+
+@keyframes live-kb-marketing {
+  0% {
+    transform: translate3d(-2.7%, -0.7%, 0) scale(1.01) rotate(0.5deg);
+  }
+  50% {
+    transform: translate3d(0.3%, 0.4%, 0) scale(1.06) rotate(-0.08deg);
+  }
+  100% {
+    transform: translate3d(2.7%, 1.1%, 0) scale(1.11) rotate(-0.55deg);
+  }
+}
+
+@keyframes live-kb-operacje {
+  0% {
+    transform: translate3d(-2.1%, -1.2%, 0) scale(1.10) rotate(-0.5deg);
+  }
+  50% {
+    transform: translate3d(0.5%, 0.2%, 0) scale(1.05) rotate(0.15deg);
+  }
+  100% {
+    transform: translate3d(2.6%, 1.1%, 0) scale(1.0) rotate(0.58deg);
+  }
+}
+
+/* Soft volumetric daylight rays aligned to each room's real windows */
+.live-sun-rays {
+  position: absolute;
+  inset: -28%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    var(--sun-angle, 125deg),
+    transparent 14%,
+    rgba(255, 248, 228, 0.42) 28%,
+    rgba(255, 236, 198, 0.14) 38%,
+    transparent 48%,
+    rgba(255, 245, 222, 0.28) 60%,
+    transparent 74%
+  );
+  mix-blend-mode: soft-light;
+  opacity: 0.85;
+  will-change: transform, opacity;
+  animation: live-sun-drift 9.5s ease-in-out infinite alternate;
+}
+
+@keyframes live-sun-drift {
+  0% {
+    transform: translate3d(-10%, -4%, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(1%, 1%, 0) scale(1.04);
+    opacity: 0.94;
+  }
+  100% {
+    transform: translate3d(10%, 5%, 0) scale(1.01);
+    opacity: 0.65;
+  }
+}
+
+/* Atmospheric warm sunlight bloom — breathes gently & tracks pointer subtly */
+.live-sun-wash {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at var(--shine-x, 22%) var(--shine-y, 22%),
+    rgba(255, 244, 218, 0.28) 0%,
+    rgba(255, 198, 132, 0.09) 38%,
+    transparent 68%
+  );
+  mix-blend-mode: screen;
+  opacity: 0.58;
+  will-change: opacity;
+  animation: live-sun-breath 10.5s ease-in-out infinite alternate;
+}
+
+@keyframes live-sun-breath {
+  0% { opacity: 0.42; }
+  100% { opacity: 0.82; }
+}
+
+/* Crisp subtle inner aperture framing */
+.chapter-hero-media.live-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.045);
+}
+
+@media (max-width: 960px) {
+  .chapter-hero-media.live-photo {
+    min-height: 260px;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-photo-stage {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+  .live-photo-stage img,
+  .live-sun-rays,
+  .live-sun-wash {
+    animation: none !important;
+    transform: none !important;
+  }
+  .live-sun-rays,
+  .live-sun-wash {
+    opacity: 0 !important;
+  }
+}
